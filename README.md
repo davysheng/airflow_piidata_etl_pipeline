@@ -1,4 +1,4 @@
-#🚀 End-to-End PII Data ETL Pipeline 'foudation project' (Airflow & AWS S3)
+# 🚀 End-to-End PII Data ETL Pipeline 'foudation project' (Airflow & AWS S3)
 
 ---
 
@@ -7,7 +7,7 @@
 ---
 
 ### 🎯 Project Focus
-> **Role Focus**: Data Engineering / Data Security / Cloud Integration
+> **Role Focus**: Data Engineering / Data Security / Cloud Integration  
 > **Objective**: Building a robust, automated pipeline to handle sensitive data compliance (PII).
 
 
