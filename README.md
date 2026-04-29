@@ -1,10 +1,12 @@
-<img width="1610" height="1078" alt="image" src="https://github.com/user-attachments/assets/4c1a006b-8eaa-41a4-8e54-b88bf3462d7e" /># 🚀 End-to-End PII Data ETL Pipeline (Airflow & AWS S3)
+#🚀 End-to-End PII Data ETL Pipeline 'foudation project' (Airflow & AWS S3)
 
 ---
 
 > **Note**: This is a foundational project developed as part of my Data Engineering portfolio. It showcases my ability to build automated, secure, and cloud-integrated ETL pipelines using industry-standard tools like Airflow and AWS. My focus here is on **Data Security (PII masking)** and **Modular Code Architecture**.
 
 ---
+
+### 🎯 Project Focus
 > **Role Focus**: Data Engineering / Data Security / Cloud Integration
 > **Objective**: Building a robust, automated pipeline to handle sensitive data compliance (PII).
 
